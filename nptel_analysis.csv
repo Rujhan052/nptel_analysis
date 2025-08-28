@@ -1,0 +1,146 @@
+﻿Course Name,Timeline,Enrolled,Silver,Gold,Elite,Min Marks,Max Marks,Average Mark
+Python for Beginners,Jan–Mar,2744,45,12,8,12,98,67
+Advanced Python Programming,Jan–Mar,1935,34,9,6,20,95,62
+Data Science Fundamentals,Jan–Mar,1783,39,10,7,15,96,66
+Machine Learning Basics,Feb–Apr,2450,41,11,5,10,92,59
+Deep Learning with TensorFlow,Feb–Apr,2122,38,9,7,18,91,63
+Natural Language Processing,Feb–Apr,1988,42,12,6,21,94,64
+Computer Vision Essentials,Mar–May,2567,50,13,9,14,97,68
+Big Data with Hadoop,Mar–May,1890,33,8,6,12,90,61
+Cloud Computing with AWS,Mar–May,2105,40,10,7,16,92,65
+DevOps Fundamentals,Apr–Jun,1760,36,9,6,19,94,60
+Kubernetes & Docker,Apr–Jun,1994,37,10,6,17,96,62
+Web Development with React,Apr–Jun,2211,42,11,8,13,93,64
+Full Stack JavaScript,May–Jul,2455,48,13,9,15,98,67
+Java Programming Essentials,May–Jul,2320,39,10,7,20,95,65
+Advanced Java & Spring Boot,May–Jul,2140,38,11,7,18,91,63
+C++ Programming Fundamentals,Jun–Aug,1875,32,8,5,21,92,59
+Algorithms & Data Structures,Jun–Aug,1998,44,12,8,14,97,66
+Database Management (SQL),Jun–Aug,2050,36,9,6,12,94,62
+MongoDB for Developers,Jul–Sep,2544,43,11,7,19,96,65
+Cybersecurity Fundamentals,Jul–Sep,2301,41,10,7,16,93,64
+Ethical Hacking Basics,Jul–Sep,2178,40,11,6,13,95,66
+Blockchain Fundamentals,Aug–Oct,2012,35,9,6,17,94,63
+Cryptocurrency & DeFi,Aug–Oct,1889,34,8,5,21,91,62
+Artificial Intelligence Basics,Aug–Oct,2109,47,12,8,18,97,67
+Robotics & Automation,Sep–Nov,2234,39,10,6,15,92,61
+Data Mining and Analytics,Jan-Apr 2023,3100,450,210,95,20,96,68
+Neural Networks and Deep Learning,Jan-Apr 2023,5200,670,310,140,25,99,71
+Software Engineering,Jul-Oct 2023,2800,390,190,80,15,94,65
+Principles of Programming Languages,Jul-Oct 2023,2600,360,170,75,18,95,63
+Blockchain Technology,Jan-Apr 2022,3500,470,230,90,22,97,70
+Computer Networks,Jul-Oct 2022,4800,640,290,120,24,98,72
+Database Management Systems,Jan-Apr 2023,5300,720,340,145,23,97,69
+Mobile Computing,Jul-Oct 2023,2900,400,180,70,20,95,67
+Probability and Random Processes,Jan-Apr 2022,3400,440,210,85,19,94,66
+Theory of Computation,Jul-Oct 2022,2700,380,160,65,17,95,64
+VLSI Design,Jan-Apr 2023,2500,330,150,60,21,93,62
+Embedded Systems,Jul-Oct 2023,3100,420,180,70,18,96,65
+Internet of Things (IoT),Jan-Apr 2023,4800,640,310,125,20,97,70
+Control Systems,Jul-Oct 2022,2200,300,130,55,15,93,60
+Wireless Communication,Jan-Apr 2022,2700,370,160,65,16,95,62
+Artificial Intelligence for Robotics,Jul-Oct 2023,3600,490,230,90,22,97,69
+Quantum Computing Basics,Jan-Apr 2023,1800,240,120,50,25,98,72
+Compiler Design,Jul-Oct 2022,2500,340,150,60,19,95,64
+Digital Logic Design,Jan-Apr 2022,3000,400,190,80,18,94,65
+Image Processing,Jul-Oct 2023,2700,370,170,75,21,96,67
+Pattern Recognition,Jan-Apr 2023,2900,410,200,90,23,97,68
+Natural Language Processing,Jul-Oct 2022,4600,630,280,110,25,99,73
+Cryptography and Network Security,Jan-Apr 2023,4100,560,240,95,20,97,69
+Digital Signal Processing,Jul-Oct 2022,3300,440,200,80,17,95,65
+Power Electronics,Jan-Apr 2022,2300,310,130,50,16,94,61
+Cloud Computing,Jul-Oct 2023,5700,770,350,140,24,99,74
+Advanced Algorithms,Jan-Apr 2023,2600,360,160,65,20,96,68
+Computer Vision,Jul-Oct 2023,3000,420,180,75,19,97,69
+Human-Computer Interaction,Jan-Apr 2022,2100,280,120,45,18,93,63
+Machine Learning in Healthcare,Jul-Oct 2022,3200,450,190,80,21,98,70
+Data Science for Engineers,Jan-Apr 2023,5100,690,310,130,22,97,71
+Linear Algebra and Applications,Jul-Oct 2022,2800,370,160,65,17,95,66
+Digital Marketing Analytics,Jan-Apr 2022,2500,340,150,60,20,94,65
+Parallel Computing,Jul-Oct 2023,2700,380,170,70,21,96,68
+Big Data Analytics,Jan-Apr 2023,4900,660,280,115,23,98,72
+Python for Data Science,Jul-Oct 2022,6200,840,390,160,25,99,75
+R Programming,Jan-Apr 2022,3100,430,180,75,18,95,66
+Web Development,Jul-Oct 2023,5500,760,340,140,20,97,71
+Mobile App Development,Jan-Apr 2023,3600,490,210,85,22,96,69
+Cybersecurity Fundamentals,Jul-Oct 2022,4700,650,280,120,19,98,70
+Data Analytics with R,Jan-Apr 2023,"4,850","1,100",750,420,28,98,65
+Blockchain Technology,Jul-Sep 2023,"3,600",920,610,370,20,94,59
+Design Thinking,Jan-Apr 2024,"2,950",810,530,290,22,96,62
+Robotics and Control,Jul-Sep 2024,"4,100",990,710,410,25,97,63
+Biomechanics,Jan-Apr 2025,"2,700",680,490,280,30,95,64
+Cloud Computing Security,Jul-Sep 2025,"5,300","1,320",850,500,27,99,67
+Image Processing,Jan-Apr 2023,"3,400",860,590,340,24,96,61
+Game Theory,Jul-Sep 2023,"2,500",620,410,250,26,94,58
+Microelectronics,Jan-Apr 2024,"4,200","1,100",770,430,29,97,66
+Speech Processing,Jul-Sep 2024,"3,150",770,520,310,23,95,62
+Wireless Sensor Networks,Jan-Apr 2025,"3,800",930,650,370,21,98,64
+Engineering Ethics,Jul-Sep 2025,"4,500","1,000",700,390,18,92,55
+Additive Manufacturing,Jan-Apr 2023,"2,950",690,470,260,24,96,63
+Sustainable Energy Systems,Jul-Sep 2023,"3,900",910,620,360,20,97,60
+Structural Dynamics,Jan-Apr 2024,"2,600",660,450,270,25,94,59
+Thermodynamics,Jul-Sep 2024,"4,800","1,230",840,490,28,99,68
+Power Electronics,Jan-Apr 2025,"3,700",880,600,350,22,96,63
+Human-Computer Interaction,Jul-Sep 2025,"5,100","1,320",900,520,21,98,66
+Geotechnical Engineering,Jan-Apr 2023,"2,850",700,480,290,26,95,61
+Urban Planning,Jul-Sep 2023,"3,450",820,560,320,23,94,60
+Financial Management,Jan-Apr 2023,"4,600","1,200",820,470,30,97,66
+Principles of Marketing,Jul-Sep 2023,"5,100","1,310",890,510,25,98,64
+Organizational Behavior,Jan-Apr 2024,"3,800",920,650,380,28,96,65
+Strategic Management,Jul-Sep 2024,"4,250","1,050",710,420,27,99,67
+Human Resource Management,Jan-Apr 2025,"4,900","1,180",770,450,24,95,63
+Business Analytics,Jul-Sep 2025,"5,400","1,340",930,520,29,98,68
+Environmental Science & Sustainability,Jan-Apr 2023,"3,600",870,590,340,22,96,61
+Climate Change and Adaptation,Jul-Sep 2023,"2,900",680,470,270,26,94,60
+Environmental Law & Policy,Jan-Apr 2024,"2,750",640,440,250,23,95,62
+Renewable Energy Policy,Jul-Sep 2024,"3,200",750,520,310,28,97,65
+Human Wellbeing and Happiness,Jan-Apr 2025,"4,100",960,660,370,20,92,58
+Psychology of Learning,Jul-Sep 2025,"3,700",830,560,330,24,96,62
+Healthcare Management,Jan-Apr 2023,"3,900",900,610,360,21,95,61
+Public Policy and Governance,Jul-Sep 2023,"2,800",670,470,260,26,94,59
+Project Management,Jan-Apr 2024,"5,000","1,250",880,510,28,99,68
+Leadership & Communication,Jul-Sep 2024,"4,500","1,120",760,440,23,97,64
+International Business,Jan-Apr 2025,"4,700","1,190",810,470,25,98,66
+Entrepreneurship Development,Jul-Sep 2025,"5,200","1,350",940,560,30,99,69
+Operations Management,Jan-Apr 2023,"4,100",990,680,390,24,96,63
+Business Ethics,Jul-Sep 2023,"3,600",850,590,340,22,94,61
+Supply Chain Management,Jul-Sep 2024,"4,600","1,140",780,440,27,97,76
+Risk Management in Business,Jan-Apr 2025,"3,800",910,630,370,25,95,73
+Corporate Finance,Jul-Sep 2025,"4,900","1,200",820,480,28,98,78
+Managerial Economics,Jan-Apr 2023,"4,200",970,690,400,22,97,75
+Data-Driven Decision Making,Jul-Sep 2023,"3,700",860,610,340,29,96,74
+Environmental Impact Assessment,Jan-Apr 2024,"2,900",670,450,280,21,95,70
+Natural Resource Management,Jul-Sep 2024,"3,200",730,500,300,23,96,72
+Energy & Environment,Jan-Apr 2025,"2,700",620,430,250,26,94,69
+Sustainable Development,Jul-Sep 2025,"3,500",800,560,320,25,97,77
+Human Rights and Ethics,Jan-Apr 2023,"2,600",590,400,230,20,92,71
+Gender and Development Studies,Jul-Sep 2023,"2,900",660,460,270,24,93,72
+Sociology of Health,Jan-Apr 2024,"2,400",540,370,210,22,94,68
+Counseling Psychology,Jul-Sep 2024,"3,100",700,490,300,26,95,74
+Mindfulness and Stress Management,Jan-Apr 2025,"3,600",840,590,330,20,92,78
+Artificial Intelligence for Managers,Jul-Sep 2025,"4,400","1,080",750,420,28,98,79
+Blockchain in Business,Jan-Apr 2023,"4,100",990,680,390,29,99,77
+Financial Risk Analytics,Jul-Sep 2023,"3,800",910,630,370,25,98,76
+Principles of Microfinance,Jan-Apr 2024,"2,700",640,440,250,22,94,67
+Rural Development and Policy,Jul-Sep 2024,"2,500",590,420,230,23,93,70
+Healthcare Analytics,Jan-Apr 2025,"3,900",940,660,380,27,96,75
+Electrical Machines,Jan-Apr 2023,"3,200",530,310,180,12,92,48
+Power Electronics,Jul-Sep 2023,"2,800",470,290,160,10,90,52
+Control Systems,Jan-Apr 2024,"3,400",610,350,200,15,93,55
+Digital Signal Processing,Jul-Sep 2024,"2,900",490,300,170,14,91,50
+Thermodynamics,Jan-Apr 2025,"3,600",540,320,180,18,94,46
+Fluid Mechanics,Jul-Sep 2025,"3,100",500,310,190,20,95,49
+Heat Transfer,Jan-Apr 2023,"2,700",460,280,160,17,92,53
+Engineering Mathematics III,Jul-Sep 2023,"4,200",750,420,240,10,95,47
+Probability & Random Processes,Jan-Apr 2024,"3,500",620,370,210,14,96,54
+Signals & Systems,Jul-Sep 2024,"3,000",520,310,170,12,92,51
+Analog Electronics,Jan-Apr 2025,"3,200",580,340,200,18,94,56
+Environmental Law & Policy,Jul-Sep 2025,"2,400",520,380,240,25,97,73
+Human Wellbeing & Happiness Studies,Jan-Apr 2023,"3,100",710,490,310,26,98,78
+Disaster Management,Jul-Sep 2023,"3,300",770,520,320,28,96,75
+Organizational Behavior,Jan-Apr 2024,"3,600",880,590,340,29,98,79
+Business Analytics,Jul-Sep 2024,"4,400","1,020",720,410,27,99,77
+Entrepreneurship Development,Jan-Apr 2025,"3,900",910,640,350,25,96,74
+Principles of Marketing,Jul-Sep 2025,"4,200",980,690,390,29,98,76
+Climate Change & Sustainability,Jan-Apr 2023,"2,800",610,420,250,23,94,70
+Health & Nutrition,Jul-Sep 2023,"3,000",670,460,280,24,96,72
